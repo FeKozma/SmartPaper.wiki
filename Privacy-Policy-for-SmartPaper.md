@@ -1,42 +1,32 @@
-SmartPaper respects your privacy. This policy explains how the app handles your data.
+# Privacy Policy for SmartPaper
 
-Information We Collect
+**Effective Date:** [Insert Date]
 
-Location Data:
-SmartPaper may access your device’s location in order to:
+SmartPaper respects your privacy. This policy explains how the app handles your data.  
 
-Retrieve local weather conditions.
+## Information We Collect  
+- **Location Data:**  
+  SmartPaper may access your device’s location in order to:  
+  - Retrieve local weather conditions.  
+  - Calculate distances between points for app functionality.  
 
-Calculate distances between points for app functionality.
+## How We Use Information  
+- Location data is used to:  
+  - Provide features such as weather-based wallpapers.  
+  - Perform distance calculations inside the app.  
+- Location data is **shared with a third-party weather service** solely for retrieving local weather information.  
 
-How We Use Information
+## Data Storage  
+- SmartPaper does **not store, collect, or upload any personal data** to external servers.  
+- All processing (other than retrieving weather) happens locally on your device.  
 
-Location data is used to:
+## Third Parties  
+- SmartPaper uses a third-party weather provider. Your approximate location is transmitted to this provider to retrieve current weather conditions.  
+- No other data is shared with third parties.  
 
-Provide features such as weather-based wallpapers.
+## Your Control  
+- You can disable location permissions at any time in your device settings.  
+- Without location access, some features (like weather-based wallpapers) may not function properly.  
 
-Perform distance calculations inside the app.
-
-Location data is shared with a third-party weather service solely for retrieving local weather information.
-
-Data Storage
-
-SmartPaper does not store, collect, or upload any personal data to external servers.
-
-All processing (other than retrieving weather) happens locally on your device.
-
-Third Parties
-
-SmartPaper uses a third-party weather provider. Your approximate location is transmitted to this provider to retrieve current weather conditions.
-
-No other data is shared with third parties.
-
-Your Control
-
-You can disable location permissions at any time in your device settings.
-
-Without location access, some features (like weather-based wallpapers) may not function properly.
-
-Changes to This Policy
-
-We may update this Privacy Policy from time to time. Updates will be reflected in the app and/or this document.
+## Changes to This Policy  
+We may update this Privacy Policy from time to time. Updates will be reflected in the app and/or this document.  
