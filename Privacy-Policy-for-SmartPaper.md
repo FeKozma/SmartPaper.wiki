@@ -1,7 +1,3 @@
-# Privacy Policy for SmartPaper
-
-**Effective Date:** [Insert Date]
-
 SmartPaper respects your privacy. This policy explains how the app handles your data.  
 
 ## Information We Collect  
